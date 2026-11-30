@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Khám phá những món ăn nổi tiếng và tinh hoa ẩm thực Việt Nam">
+    <title>Ẩm Thực Việt Nam - Tinh Hoa Hương Vị</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🍜</span>
+                <span class="logo-text">Việt<span class="accent">Food</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Trang Chủ</a></li>
+                <li><a href="#dishes" class="nav-link">Món Ăn</a></li>
+                <li><a href="#about" class="nav-link">Giới Thiệu</a></li>
+                <li><a href="#contact" class="nav-link">Liên Hệ</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <p class="hero-subtitle">✦ Tinh hoa ẩm thực Việt ✦</p>
+            <h1 class="hero-title">Hương Vị <span class="gradient-text">Việt Nam</span></h1>
+            <p class="hero-desc">Khám phá hành trình ẩm thực đầy màu sắc từ Bắc vào Nam — nơi mỗi món ăn là một câu chuyện văn hóa.</p>
+            <div class="hero-buttons">
+                <a href="#dishes" class="btn btn-primary">Khám Phá Ngay</a>
+                <a href="#about" class="btn btn-outline">Tìm Hiểu Thêm</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Món Ăn Đặc Sản</p>
+                </div>
+                <div class="stat">
+                    <h3>3</h3>
+                    <p>Vùng Miền</p>
+                </div>
+                <div class="stat">
+                    <h3>1000+</h3>
+                    <p>Năm Lịch Sử</p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- FILTER TABS -->
+    <section class="dishes-section" id="dishes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Bộ Sưu Tập</span>
+                <h2 class="section-title">Món Ăn <span class="gradient-text">Nổi Tiếng</span></h2>
+                <p class="section-desc">Những món ăn đã làm nên tên tuổi ẩm thực Việt Nam trên bản đồ thế giới</p>
+            </div>
+
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">Tất Cả</button>
+                <button class="filter-btn" data-filter="bac">Miền Bắc</button>
+                <button class="filter-btn" data-filter="trung">Miền Trung</button>
+                <button class="filter-btn" data-filter="nam">Miền Nam</button>
+            </div>
+
+            <div class="dishes-grid" id="dishesGrid">
+                <!-- Cards sẽ được render bằng JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=800" alt="Ẩm thực Việt Nam">
+                <div class="about-badge">
+                    <span class="badge-number">100%</span>
+                    <span class="badge-text">Hương Vị<br>Đích Thực</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-tag">Về Chúng Tôi</span>
+                <h2 class="section-title">Câu Chuyện <span class="gradient-text">Ẩm Thực</span></h2>
+                <p>Ẩm thực Việt Nam là sự kết hợp hài hòa giữa hương vị, màu sắc và triết lý sống. Mỗi món ăn không chỉ là thức ăn mà còn là biểu tượng văn hóa, chứa đựng tình cảm gia đình và sự tinh tế của người Việt.</p>
+                <p>Từ bát phở nóng hổi của Hà Nội, đến bún bò Huế đậm đà, hay bánh mì Sài Gòn — tất cả đều góp phần tạo nên bức tranh ẩm thực đa dạng và phong phú.</p>
+                <ul class="about-features">
+                    <li><span class="check">✓</span> Nguyên liệu tươi sạch, tự nhiên</li>
+                    <li><span class="check">✓</span> Công thức truyền thống lâu đời</li>
+                    <li><span class
